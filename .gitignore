@@ -1,0 +1,14 @@
+# Build output
+target/
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+
+# Playwright browser binaries
+.playwright-browsers/
+
+# Local credentials and test data
+src/test/resources/testdata/users.json
+src/test/resources/testdata/users.local.json
