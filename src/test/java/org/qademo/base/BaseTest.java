@@ -1,13 +1,13 @@
-package org.example.base;
+package org.qademo.base;
 
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserContext;
 import com.microsoft.playwright.BrowserType;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
-import org.example.pages.LoginPage;
-import org.example.utils.ConfigReader;
-import org.example.utils.LoginUser;
+import org.qademo.pages.LoginPage;
+import org.qademo.utils.ConfigReader;
+import org.qademo.utils.LoginUser;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 

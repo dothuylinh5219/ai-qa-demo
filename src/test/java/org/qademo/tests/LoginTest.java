@@ -1,9 +1,9 @@
-package org.example.tests;
+package org.qademo.tests;
 
-import org.example.base.BaseTest;
-import org.example.pages.LoginPage;
-import org.example.utils.LoginUser;
-import org.example.utils.UserDataReader;
+import org.qademo.base.BaseTest;
+import org.qademo.pages.LoginPage;
+import org.qademo.utils.LoginUser;
+import org.qademo.utils.UserDataReader;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 import org.junit.jupiter.api.Timeout;

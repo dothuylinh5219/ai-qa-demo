@@ -1,4 +1,4 @@
-package org.example;
+package org.qademo;
 
 import com.microsoft.playwright.*;
 

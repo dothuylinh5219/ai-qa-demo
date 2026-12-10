@@ -1,4 +1,4 @@
-package org.example.pages;
+package org.qademo.pages;
 
 import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
@@ -6,7 +6,9 @@ import com.microsoft.playwright.TimeoutError;
 import com.microsoft.playwright.options.AriaRole;
 import com.microsoft.playwright.options.WaitForSelectorState;
 import com.microsoft.playwright.options.WaitUntilState;
-import org.example.utils.ConfigReader;
+import org.qademo.utils.ConfigReader;
+
+import java.util.regex.Pattern;
 
 public class LoginPage {
     private final Page page;
@@ -43,7 +45,8 @@ public class LoginPage {
 
     public boolean waitForDashboard() {
         try {
-            page.waitForURL("**/account**", new Page.WaitForURLOptions()
+            page.waitForURL(Pattern.compile(".*/(account|admin/dashboard)(?:/.*)?(?:\\?.*)?$"),
+                    new Page.WaitForURLOptions()
                     .setTimeout(ConfigReader.getInt("navigationTimeout", 120000)));
             return true;
         } catch (TimeoutError e) {
@@ -52,7 +55,7 @@ public class LoginPage {
     }
 
     public boolean isDashboardDisplayed() {
-        return page.url().contains("/account");
+        return page.url().contains("/account") || page.url().contains("/admin/dashboard");
     }
 
     public String getErrorMessage() {

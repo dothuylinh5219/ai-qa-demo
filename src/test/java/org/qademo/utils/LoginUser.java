@@ -1,4 +1,4 @@
-package org.example.utils;
+package org.qademo.utils;
 
 public class LoginUser {
     private String caseName;

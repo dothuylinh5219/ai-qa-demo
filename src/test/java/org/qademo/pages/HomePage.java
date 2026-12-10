@@ -1,7 +1,7 @@
-package org.example.pages;
+package org.qademo.pages;
 
 import com.microsoft.playwright.Page;
-import org.example.utils.ConfigReader;
+import org.qademo.utils.ConfigReader;
 
 public class HomePage {
     private final Page page;

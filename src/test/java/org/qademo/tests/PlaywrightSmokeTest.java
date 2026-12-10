@@ -1,7 +1,7 @@
-package org.example.tests;
+package org.qademo.tests;
 
-import org.example.base.BaseTest;
-import org.example.pages.HomePage;
+import org.qademo.base.BaseTest;
+import org.qademo.pages.HomePage;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Timeout;
 
